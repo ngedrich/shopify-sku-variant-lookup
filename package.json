@@ -1,0 +1,25 @@
+{
+  "name": "shopify-sku-lookup",
+  "version": "1.0.0",
+  "description": "Node.js script to retrieve Shopify variant IDs from SKUs via CSV processing",
+  "main": "shopify-sku-lookup.js",
+  "scripts": {
+    "start": "node shopify-sku-lookup.js",
+    "test": "node test-sample.js"
+  },
+  "keywords": [
+    "shopify",
+    "sku",
+    "variant-id",
+    "csv",
+    "admin-api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "csv-writer": "^1.6.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  }
+}
